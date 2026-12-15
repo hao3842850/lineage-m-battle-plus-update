@@ -1,9 +1,9 @@
 {
     "_forceUpdate中文註記":  "T＝強制更新（隱藏稍後更新，必須更新）；F＝一般更新（可稍後更新）",
-    "versionCode":  1108,
-    "versionName":  "3.15.25",
-    "apkUrl":  "https://github.com/hao3842850/lineage-m-battle-plus-update/releases/download/v3.15.25/battle-plus-v3.15.25.apk",
-    "sha256":  "4399aa7469eb5be3321586b61c3c8d76abdf00e0b6ab243a6aeae574457eb864",
+    "versionCode":  1142,
+    "versionName":  "3.15.59",
+    "apkUrl":  "https://github.com/hao3842850/lineage-m-battle-plus-update/releases/download/v3.15.59/battle-plus-v3.15.59.apk",
+    "sha256":  "318a588e8cfaea73536d9fc3d8fd6ef7789d772c7f3f5bf895cb5cce7dd05b49",
     "forceUpdate":  "F",
     "notes":  "一、(更新)更新功能"
 }
