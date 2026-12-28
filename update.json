@@ -1,9 +1,9 @@
 {
     "_forceUpdate中文註記":  "T＝強制更新（隱藏稍後更新，必須更新）；F＝一般更新（可稍後更新）",
-    "versionCode":  1335,
-    "versionName":  "3.17.52",
-    "apkUrl":  "https://github.com/hao3842850/lineage-m-battle-plus-update/releases/download/v3.17.52/battle-plus-v3.17.52.apk",
-    "sha256":  "66cf3690cec4a6cd1c3156b372d8325d0c1bbe0df499987020bf15ddfebb293f",
+    "versionCode":  1394,
+    "versionName":  "3.18.11",
+    "apkUrl":  "https://github.com/hao3842850/lineage-m-battle-plus-update/releases/download/v3.18.11/battle-plus-v3.18.11.apk",
+    "sha256":  "b86c0149ea2391b694108bd41e4ebc92f37290ac0cd929268c501ea78dadb99f",
     "forceUpdate":  "F",
     "notes":  "修正部分 Android 裝置下載到 100% 後，按下「更新」卻未完成安裝的問題。\n請直接覆蓋安裝，無需移除舊版。安裝完成後請確認首頁顯示 v3.17.52。\n後台補給檢查新增附近商人和倉庫畫面辨識，僅供檢查，不會執行交易。"
 }
